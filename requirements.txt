@@ -1,0 +1,7 @@
+streamlit==1.28.0
+SpeechRecognition==3.10.0
+google-generativeai==0.3.2
+sounddevice==0.4.6
+soundfile==0.12.1
+numpy==1.24.3
+fpdf==1.7.2
